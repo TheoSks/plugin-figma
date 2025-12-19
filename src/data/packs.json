@@ -1,0 +1,56 @@
+{
+  "packs": {
+    "starter": {
+      "name": "Starter",
+      "description": "Essential components for small projects",
+      "components": ["button", "input"],
+      "tokens": {
+        "spacing": [4, 8, 12, 16, 24],
+        "radius": [4, 8],
+        "shadows": ["sm"]
+      }
+    },
+    "intermediate": {
+      "name": "Intermediate",
+      "description": "Extended set for medium-sized apps",
+      "components": ["button", "input", "card", "checkbox"],
+      "tokens": {
+        "spacing": [4, 8, 12, 16, 24, 32, 48],
+        "radius": [4, 8, 12, 16],
+        "shadows": ["sm", "md"]
+      }
+    },
+    "pro": {
+      "name": "Pro",
+      "description": "Complete UI Kit for professional projects",
+      "components": ["button", "input", "card", "checkbox", "switch"],
+      "tokens": {
+        "spacing": [4, 8, 12, 16, 24, 32, 48, 64, 96],
+        "radius": [4, 8, 12, 16, 24, 9999],
+        "shadows": ["sm", "md", "lg", "xl"]
+      }
+    }
+  },
+  "componentsMeta": {
+    "button": {
+      "name": "Button",
+      "description": "Primary action button"
+    },
+    "input": {
+      "name": "Input",
+      "description": "Text input field"
+    },
+    "card": {
+      "name": "Card",
+      "description": "Content container with shadow"
+    },
+    "checkbox": {
+      "name": "Checkbox",
+      "description": "Boolean selection control"
+    },
+    "switch": {
+      "name": "Switch",
+      "description": "Toggle switch control"
+    }
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "fonts": [
+    {
+      "id": "inter",
+      "name": "Inter",
+      "family": "Inter",
+      "fallback": "Inter"
+    },
+    {
+      "id": "sf-pro-display",
+      "name": "SF Pro Display",
+      "family": "SF Pro Display",
+      "fallback": "Inter"
+    },
+    {
+      "id": "sf-pro-text",
+      "name": "SF Pro Text",
+      "family": "SF Pro Text",
+      "fallback": "Inter"
+    },
+    {
+      "id": "helvetica-neue",
+      "name": "Helvetica Neue",
+      "family": "Helvetica Neue",
+      "fallback": "Inter"
+    },
+    {
+      "id": "custom",
+      "name": "Custom Font",
+      "family": "",
+      "fallback": "Inter"
+    }
+  ],
+  "scales": {
+    "mobile": {
+      "name": "Mobile First",
+      "description": "Optimized for mobile screens",
+      "styles": {
+        "h1": {
+          "name": "Heading 1",
+          "fontSize": 32,
+          "fontWeight": 700,
+          "lineHeight": 120
+        },
+        "h2": {
+          "name": "Heading 2",
+          "fontSize": 24,
+          "fontWeight": 700,
+          "lineHeight": 130
+        },
+        "h3": {
+          "name": "Heading 3",
+          "fontSize": 20,
+          "fontWeight": 600,
+          "lineHeight": 140
+        },
+        "bodyL": {
+          "name": "Body Large",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "lineHeight": 150
+        },
+        "bodyS": {
+          "name": "Body Small",
+          "fontSize": 14,
+          "fontWeight": 400,
+          "lineHeight": 160
+        },
+        "caption": {
+          "name": "Caption",
+          "fontSize": 12,
+          "fontWeight": 400,
+          "lineHeight": 140
+        }
+      }
+    },
+    "web": {
+      "name": "Web First",
+      "description": "Optimized for desktop screens",
+      "styles": {
+        "h1": {
+          "name": "Heading 1",
+          "fontSize": 48,
+          "fontWeight": 700,
+          "lineHeight": 120
+        },
+        "h2": {
+          "name": "Heading 2",
+          "fontSize": 32,
+          "fontWeight": 700,
+          "lineHeight": 130
+        },
+        "h3": {
+          "name": "Heading 3",
+          "fontSize": 24,
+          "fontWeight": 600,
+          "lineHeight": 140
+        },
+        "bodyL": {
+          "name": "Body Large",
+          "fontSize": 18,
+          "fontWeight": 400,
+          "lineHeight": 150
+        },
+        "bodyS": {
+          "name": "Body Small",
+          "fontSize": 16,
+          "fontWeight": 400,
+          "lineHeight": 160
+        },
+        "caption": {
+          "name": "Caption",
+          "fontSize": 13,
+          "fontWeight": 400,
+          "lineHeight": 150
+        }
+      }
+    }
+  },
+  "fontWeights": {
+    "400": "Regular",
+    "500": "Medium",
+    "600": "SemiBold",
+    "700": "Bold"
+  }
+}
